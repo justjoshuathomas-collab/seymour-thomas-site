@@ -21,7 +21,7 @@ document.getElementById('navResume').addEventListener('click', (e) => {
 
   const routes = [
     { keys: ['resume', 'cv', 'pdf'], action: () => window.open(RESUME_URL, '_blank', 'noopener') },
-    { keys: ['work', 'works', 'memo', 'project', 'writing', 'golf', 'nugget', 'nba'], target: 'works' },
+    { keys: ['work', 'works', 'memo', 'project', 'writing', 'golf', 'nugget', 'nba', 'college', 'buad', 'power bi'], target: 'works' },
     { keys: ['contact', 'email', 'linkedin', 'reach'], target: 'contact' },
     { keys: ['involve', 'resume/recent', 'product', 'kxsc', 'radio', 'activit'], target: 'involvements' },
     { keys: ['hi', 'hey', 'hello', 'about', 'seymour', 'home', 'top'], target: 'top' },
