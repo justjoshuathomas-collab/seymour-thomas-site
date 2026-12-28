@@ -43,15 +43,6 @@
 
       <!-- MEMO HERO -->
       <section class="section memo-hero" id="memo-top">
-        <div class="cloud-particles" aria-hidden="true">
-          <img class="cloud-particle cp-1" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-2" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-3" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-4" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-5" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-6" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-7" src="assets/dotted-cloud.png" alt="">
-        </div>
 
         <p class="breadcrumb reveal">
           <a href="index.html#works">Works</a><span class="sep">→</span><span class="current">2026 Open Championship — Statistical Favorites</span>
@@ -77,7 +68,7 @@
         <div class="memo-body reveal">
           <p>The Open Championship returns to Royal Birkdale Golf Club July 16–19, 2026, for the first time since 2017. This analysis uses a custom-built SQLite relational database — populated with DataGolf skill rankings, 2026 season Strokes Gained data across the PGA Tour, DP World Tour, and LIV Golf, and actual Royal Birkdale results from the 2008 and 2017 Opens — to answer one question: who is statistically most likely to win?</p>
           <p>The model combines three factors into a single composite score: a player's <strong>skill rank</strong> (DataGolf's own predictive rating), their <strong>current-season form</strong> (Strokes Gained: Total, Bayesian-shrunk to correct for small sample sizes), and a <strong>Royal Birkdale course-history bonus</strong> built from real finishing positions the last two times The Open visited this course.</p>
-          <p>The headline finding: only one player in the 156-man field checks all three boxes — elite skill rank, red-hot current form over a full season, and a proven result at Royal Birkdale. That player is Rory McIlroy. Behind him, Jon Rahm and Tyrrell Hatton round out the top three on current form alone, and one course-history specialist — Alex Noren — stands out as a longshot worth watching.</p>
+          <p>The headline finding: only one player in the 156-man field checks all three boxes — elite skill rank, red-hot current form over a full season, and a proven result at Royal Birkdale. That player is <strong>Rory McIlroy</strong>. Behind him, Jon Rahm and Tyrrell Hatton round out the top three on current form alone, and one course-history specialist — Alex Noren — stands out as a longshot worth watching.</p>
         </div>
       </section>
 
@@ -100,7 +91,7 @@
             </tbody>
           </table>
         </div>
-        <div class="memo-callout reveal"><strong>Key finding:</strong> Royal Birkdale rewards accuracy off the tee over raw distance, and skill separates less than usual here (slope 0.60–0.72 vs. 1.0) — meaning the best players in the world beat the field by <em>less</em> than they would elsewhere. Variance, luck, and weather play an outsized role. This doesn't override the skill/form model — it tempers it. A pure bomber with no Birkdale pedigree should be discounted slightly; a proven accurate ball-striker with course history should get a bump.</div>
+        <div class="memo-callout reveal"><strong>Key finding:</strong> Royal Birkdale rewards <strong>accuracy off the tee</strong> over raw distance, and skill separates less than usual here (slope 0.60–0.72 vs. 1.0) — meaning the best players in the world beat the field by <em>less</em> than they would elsewhere. Variance, luck, and weather play an outsized role. This doesn't override the skill/form model — it tempers it. A pure bomber with no Birkdale pedigree should be discounted slightly; a proven accurate ball-striker with course history should get a bump.</div>
       </section>
 
       <hr class="section-divider reveal">
@@ -298,5 +289,6 @@ ORDER BY composite_score DESC;</td></tr>
 </div>
 
 <script src="script.js"></script>
+<script src="sky.js"></script>
 </body>
 </html>

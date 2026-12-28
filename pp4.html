@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="wide">
 
 <div class="page">
   <div class="card">
@@ -43,29 +43,22 @@
 
       <!-- HERO -->
       <section class="section memo-hero" id="memo-top">
-        <div class="cloud-particles" aria-hidden="true">
-          <img class="cloud-particle cp-1" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-2" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-3" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-4" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-5" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-6" src="assets/dotted-cloud.png" alt="">
-          <img class="cloud-particle cp-7" src="assets/dotted-cloud.png" alt="">
-        </div>
         <p class="breadcrumb reveal">
           <a href="index.html#works">Works</a><span class="sep">→</span><span class="current">Does a Pricier College Pay You Back?</span>
         </p>
         <p class="dot-marker reveal">BUAD 310 · Regression analysis</p>
         <h1 class="memo-title reveal"><span class="word" style="animation-delay:0.00s">Does</span> <span class="word" style="animation-delay:0.05s">a</span> <span class="word" style="animation-delay:0.10s">Pricier</span> <span class="word" style="animation-delay:0.15s">College</span> <span class="word" style="animation-delay:0.20s">Pay</span> <span class="word" style="animation-delay:0.25s">You</span> <span class="word" style="animation-delay:0.30s">Back?</span></h1>
-        <p class="memo-byline reveal">Seymour Thomas, with my BUAD 310 project group</p>
+        <p class="memo-byline reveal">Seymour Thomas and my BUAD 310 group</p>
         <div class="memo-body reveal">
-          <p>College is expensive, so we wanted to know if paying more gets you more. We looked at 706 U.S. universities and compared what they charge with what their graduates earn. I rebuilt our class project as an interactive report you can play with.</p>
+          <p>This was a group project for BUAD 310 (Applied Business Statistics). We had to do our own research and come to our own conclusions. Ours looked at 706 U.S. universities and what their graduates end up earning.</p>
+          <p>The first version was a Google Doc with an Excel file behind it. Later I went back to our findings and rebuilt them in Power BI, so you can click through them yourself.</p>
         </div>
       </section>
 
       <!-- REPORT -->
       <section class="section report-section" id="report">
-        <div class="report-frame">
+        <div class="report-bar"><span>The report has four pages. Use the links on its left side.</span><button type="button" id="fsBtn">Full screen ⛶</button></div>
+        <div class="report-frame" id="reportFrame">
           <iframe title="Interactive report: Does a Pricier College Pay You Back?" src="https://app.powerbi.com/view?r=eyJrIjoiNmMwNmUxYmUtZWFjMy00ZGU5LTkxYmEtODc1NjA4NDg1YWQwIiwidCI6IjlkZGFhY2ExLTM4OWYtNGNiMS1hMTEzLTA4MWJlNmNjMjVmYyIsImMiOjZ9" allowfullscreen loading="lazy"></iframe>
         </div>
         <p class="report-note">Best on a computer. <a href="https://app.powerbi.com/view?r=eyJrIjoiNmMwNmUxYmUtZWFjMy00ZGU5LTkxYmEtODc1NjA4NDg1YWQwIiwidCI6IjlkZGFhY2ExLTM4OWYtNGNiMS1hMTEzLTA4MWJlNmNjMjVmYyIsImMiOjZ9" target="_blank" rel="noopener">Open it full screen ↗</a></p>
@@ -73,14 +66,34 @@
 
       <hr class="section-divider reveal">
 
-      <!-- TAKEAWAYS -->
+      <section class="section" id="process">
+        <h2 class="memo-section-heading reveal">What we did</h2>
+        <div class="memo-body reveal">
+          <p>Before running anything, we made our guesses. We figured average <strong>SAT score</strong> would matter most, followed by whether a school is public or private.</p>
+          <p>Then we tested <strong>price</strong> by itself. There was a connection, but a weak one. Price explained about 8% of the differences in earnings, and transforming the data a few ways didn't help much.</p>
+          <p>We also made some new variables, like <strong>net cost</strong> after financial aid and return on investment, and compared a set of schools that included USC and Princeton, our top pick.</p>
+          <p>For our own model, we used <strong>state data</strong> to look at education and income. It explained about 74% of the differences between states, but no single factor stood out.</p>
+        </div>
+      </section>
+
+      <hr class="section-divider reveal">
+
       <section class="section" id="takeaways">
         <h2 class="memo-section-heading reveal">What we found</h2>
         <div class="memo-body reveal">
-          <p><strong>Price on its own says very little.</strong> It explains only about 8% of the differences in graduate earnings between schools.</p>
-          <p><strong>SAT scores and school type say much more.</strong> Adding both to price brings that to about 39%.</p>
-          <p><strong>Try your own school.</strong> On the third page, set the SAT score, price and school type to see what our model predicts. It starts on USC.</p>
-          <p class="memo-aside">These are school-wide averages and patterns, not cause and effect. Most of what affects earnings isn't in our model, so it can't tell you what any one person will make.</p>
+          <p>We were right about <strong>SAT scores</strong>. On their own they explain about 31% of the differences, a lot more than price does.</p>
+          <p><strong>Public vs. private</strong> was the surprise. We expected private school grads to often come out ahead, but the two averages are almost the same. With the same price and SAT score, our model actually puts public schools about <strong>$9,200 higher</strong>.</p>
+          <p>We also thought SAT scores might count differently at public and private schools. They do a little, but not enough to change much.</p>
+          <p>Price, SAT score and school type together explain about <strong>39%</strong>. That leaves a lot unexplained, so I wouldn't pick a college based on this alone. These are school averages, and they don't prove cause and effect.</p>
+        </div>
+      </section>
+
+      <hr class="section-divider reveal">
+
+      <section class="section" id="rebuild">
+        <h2 class="memo-section-heading reveal">Since we turned it in</h2>
+        <div class="memo-body reveal">
+          <p>When the data was cleaned up for the rebuild, two schools (Amherst and BYU) turned out to be labeled as the wrong type. With that fixed, a few numbers are slightly different from our original write-up.</p>
         </div>
       </section>
 
@@ -107,5 +120,12 @@
 </div>
 
 <script src="script.js"></script>
+<script src="sky.js"></script>
+<script>
+  const frame = document.getElementById('reportFrame');
+  const btn = document.getElementById('fsBtn');
+  if (frame.requestFullscreen) btn.addEventListener('click', () => frame.requestFullscreen());
+  else btn.hidden = true;
+</script>
 </body>
 </html>
